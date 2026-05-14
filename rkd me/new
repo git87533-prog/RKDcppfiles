@@ -1,0 +1,45 @@
+difference betwenn inline an normal is_function
+inlne- function code is directly substitued directly at the site of calloc
+  normal function - folows normal procedure of using a function
+
+  no function call is overhead
+  function call overhead in _A_NORMAL
+
+  exection is faster
+  exection is slower
+   
+  more memory usage
+  less memeory usage of nomrmal func
+    inline used for samll programs . dont work on loops or recursion functions
+    inline return type func name( parameter){ // shows like within  a line ;
+        body;
+    }
+     
+    nickname deko variable is called reference variable.
+    kunai variable laii arko name deko chha vaney
+    why needed?
+    ans sajilo hunchha
+    readiabiilty hucnhha\
+    safety 
+    mostly used to pass values to the variabl in the fucntion 
+
+    differences betwn normal and reference varibale ;
+    1 storage container to store alues.                alias nickname of antoher variable 
+    2 has its own memeory space                         share the maemory space of the varibale it is referecicy
+    3 optional initalization at te time of delcaration                 mandatory initalization at the time of declaration
+    4 can be reassigned to anothervalue                          its not possible.
+    5 int a;                      int a;               additonal points , cant be null( refernce operator)
+                                     int &ref=a;
+                 differences for pointer in counter to the same points for reference variable;
+                 1 variable that stores only address 
+                 2 has its own memeory space
+                 3 initalization is optional
+                 4 it is reassignable ;
+                 5 *p;
+                 6 suppoorts pointer airthmatic ; but refernce doesnt 
+
+
+              
+
+
+
